@@ -1,0 +1,45 @@
+/** Media Queries **/
+@mixin telefono {
+    @media (min-width: #{$telefono}) {
+        @content;
+    }
+}
+
+@mixin tablet {
+    @media (min-width: #{$tablet}) {
+        @content;
+    }
+}
+  
+@mixin desktop {
+    @media (min-width: #{$desktop}) {
+        @content;
+    }
+}
+@mixin grid($columnas, $espaciado ) {
+    display: grid;
+    gap: $espaciado;
+    grid-template-columns: repeat($columnas, 1fr);
+} 
+
+
+@mixin btn($bgcolor){
+    background-color: $bgcolor;
+    color: $blanco;
+    display: block;
+    border: 2px solid darkgray;
+    text-decoration: none;
+    padding: 1rem 2rem;
+    text-align: center;
+    text-transform: uppercase;
+
+    &:hover {
+        
+                background-color: darken($bgcolor, 8);
+        
+            }
+        }
+
+
+   
+

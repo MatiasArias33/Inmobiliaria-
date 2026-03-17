@@ -1,0 +1,27 @@
+.title{
+    margin: 5rem 0;
+    font-weight: $regular;
+    
+}
+
+.icono-individual{
+    
+
+    text-align: center;
+
+    img{
+        height: 11rem;
+    }
+    
+    h2{
+        text-transform:uppercase;    
+    }
+
+}
+
+.iconos-nostros{
+    @include tablet{
+        display: flex;
+        gap: 5rem;
+    }
+}

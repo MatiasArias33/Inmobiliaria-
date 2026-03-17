@@ -1,0 +1,68 @@
+@include tablet {
+    .contenedor-anuncios{
+        margin: 0 10rem;
+         
+        @include grid(3, 10rem); 
+    }
+}
+
+
+
+.anuncios{
+    
+    background-color: lighten( $gris, 5);
+    border: 1px solid lighten($grisOscuro, 20);
+    margin: 5rem;
+
+    &:hover{
+        box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+    }
+
+    @include tablet{
+        margin: 0.5rem;
+    }
+   
+    
+
+
+    .contenido-anuncio{
+       padding: 1cap;
+    }
+    h3{
+        font-size: 2rem;
+    }
+    p{
+        font-size: 1.5rem;
+    }
+
+    h3,p{
+        margin: 0;
+    }
+    .precio{
+        color: $verde;
+        font-weight: $bold;
+        font-size: 2rem;
+    }
+
+}   
+
+.icono-anuncio{
+    padding: 0;
+    list-style: none;
+    display: flex;
+    
+    li {
+        flex: 0.8;
+        display: flex;
+        justify-content: center;
+        
+        img{
+          flex: 0 0 1rem;
+          margin-right: 1rem;
+        }
+    }
+    
+   
+}
+
+

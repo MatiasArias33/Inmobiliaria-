@@ -1,0 +1,65 @@
+
+
+@include tablet{
+    .seccion-inferior{
+
+       display: grid;
+
+       grid-template-columns: 2fr 1fr ;
+
+       column-gap: 4rem;
+        
+    }
+    .contenido-blogs{
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        column-gap: 2rem;
+        
+    }
+    
+       
+}
+    
+
+.texto-entrada{
+    a{
+        color: black;
+    }
+    h4{
+        margin: 0;
+
+        line-height: 1.6;
+        /* para crear un separador con css*/
+        &::after{
+            content:'';
+            display: block;
+            width: 10rem;
+            height: .5rem;
+            background-color: $verdeClaro;
+        }
+    }
+    span{
+        color: $amarillo;
+        font-weight: $black;
+    }
+}
+
+
+.testimoniales{
+    background-color: $verdeClaro;
+    padding: 5rem;
+    border-radius: 1rem;
+
+
+    p{
+        text-align: end;
+    }
+    blockquote{
+        content:'';
+        background-image: url("../../img/comilla.svg");
+        background-repeat: no-repeat;
+        width: 5rem;
+    }
+
+
+}

@@ -1,0 +1,20 @@
+{
+  "name": "bienesraices",
+  "version": "1.0.0",
+  "description": "Curso Desarrollo Web Completo",
+  "main": "gulpfile.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "author": "Juan De La Torre",
+  "license": "ISC",
+  "devDependencies": {
+    "del": "^8.0.1",
+    "gulp-autoprefixer": "^10.0.0",
+    "sass": "^1.97.3",
+    "terser": "^5.46.0",
+    "vite": "^7.3.1"
+  }
+}
