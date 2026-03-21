@@ -1,0 +1,22 @@
+.contenido-nosotros{
+    margin: 0 3rem;
+    @include tablet{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 3rem;
+        align-items: center;
+    }
+}
+.texto-nostros{
+    line-height: 3rem;
+    blockquote{
+        text-align: center;
+        margin-bottom: 3rem;
+        font-weight: $black;
+        font-size: 2rem;
+    }
+
+}
+
+
+

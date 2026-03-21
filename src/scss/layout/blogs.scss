@@ -47,19 +47,21 @@
 
 .testimoniales{
     background-color: $verdeClaro;
-    padding: 5rem;
+    padding: 2rem;
     border-radius: 1rem;
 
 
-    p{
-        text-align: end;
-    }
+ 
     blockquote{
-        content:'';
-        background-image: url("../../img/comilla.svg");
-        background-repeat: no-repeat;
-        width: 5rem;
+      
+        padding-left: 2rem;
+        position: relative;
+     img{
+        position: absolute;
+        width: 6rem;
+        top: -3px;
+        left: -40px;
+     } 
+        
     }
-
-
 }

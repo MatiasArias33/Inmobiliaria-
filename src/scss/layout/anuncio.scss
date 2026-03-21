@@ -1,8 +1,8 @@
 @include tablet {
     .contenedor-anuncios{
-        margin: 0 10rem;
+        margin: 0 5rem;
          
-        @include grid(3, 10rem); 
+        @include grid(3, 1rem); 
     }
 }
 
@@ -55,10 +55,11 @@
         flex: 0.8;
         display: flex;
         justify-content: center;
+        align-items: center;
         
         img{
-          flex: 0 0 1rem;
-          margin-right: 1rem;
+        width: 4rem;
+        margin-right: .8rem;
         }
     }
     

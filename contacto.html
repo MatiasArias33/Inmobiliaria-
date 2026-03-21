@@ -26,9 +26,68 @@
 
     </div>
     </header>
+    <picture>
+        <img src="./src/img/destacada3.jpg" alt="imagen contacto">
+    </picture>
+    <h2>Contactanos</h2>
 
     <main class="contenedor">
-       
+       <form class="formulario">
+            <fieldset>
+                <legend>informacion personal</legend>
+                <label for="name">Nombre</label>
+                <input type="text" id="name" placeholder="Ingresa tu nombre">
+                
+                <label for="mail">E-mail</label>
+                <input type="mail" id="mail" placeholder="Ingresa tu Email">
+
+                <label for="phone">Telefono</label>
+                <input type="tel" id="phone" placeholder="Ingresa tu telefono">
+                
+                <label for="msn">mensaje</label>
+                <textarea name="mensaje" id="msn"></textarea>                
+            </fieldset>
+
+            <fieldset>
+                <legend>Informacion de la propiedad</legend>
+
+                <label for="option">vender o comprar</label>
+                <select id="option">
+                    <option value="" disabled selected>--selecionar--</option>
+                    <option value="vender">Vender</option>
+                    <option value="comprar">comprar</option>
+                </select>
+
+                <label for="presupuesto">Presupuesto</label>
+                <input type="num" id="presupuesto" placeholder="Ingresa presupuesto">
+            </fieldset>
+
+            <fieldset>
+                <legend>informacion de la propiedad</legend>
+                <p>Como desea que lo contactemos</p>
+                <div class="contacto-form">
+                    <label for="telefono">Telefono</label>
+                    <input name="contacto" type="radio" id="telefono" placeholder="Ingresa tu telefono">
+                    
+                    <label for="E-mail">E-mail</label>
+                    <input name="contacto" type="radio" id="E-mail" placeholder="Ingresa tu telefono">
+                </div>
+                <p>Si eligio telefono elija un horario para contactarlo</p>
+
+                 <label for="fecha">Telefono</label>
+                <input type="date" id="fecha" placeholder="Ingresa tu telefono">
+                 
+                <label for="hours">Telefono</label>
+                <input type="time" id="hours" placeholder="Ingresa tu telefono" min="9:00" max="19:00">
+            </fieldset>
+
+            <input type="submit" class="boton-verde btn-submit" value="enviar">
+
+
+
+
+                
+       </form>
 
     </main>
 
